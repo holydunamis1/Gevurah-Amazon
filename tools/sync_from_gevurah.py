@@ -133,6 +133,7 @@ class ReviewService implements ReviewPort {{
 """
     patch(settings, block, '', 'Settings hides Remove Ads and Restore')
     patch(settings, "import '../widgets/entitlement_badge.dart';\n", '', 'Settings drops the unused badge import')
+    patch(settings, "import '../providers/entitlement_provider.dart';\n", '', 'Settings drops the unused provider import')
     patch(settings, "import 'parts/purchase_feedback.dart';\n", '', 'Settings drops the unused feedback import')
     patch(settings, "          final bool removed = app.entitlement.value.adsRemoved;\n          final bool busy = app.entitlement.value.activity != EntitlementActivity.idle;\n", '', 'Settings drops the unused locals')
 

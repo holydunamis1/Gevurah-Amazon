@@ -8,7 +8,6 @@ import '../l10n/l10n_helpers.dart';
 import '../l10n/language_names.dart';
 import '../providers/app_providers.dart';
 import '../providers/app_scope.dart';
-import '../providers/entitlement_provider.dart';
 import '../providers/locale_provider.dart';
 import '../theme/icon_aliases.dart';
 import '../theme/tokens.dart';
