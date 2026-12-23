@@ -1,0 +1,6 @@
+3D assets (Creative Commons Attribution 4.0, http://creativecommons.org/licenses/by/4.0/)
+
+"Y Bot" character and boxing animations: Adobe Mixamo (Y Bot modified: trunks, boxing gloves, face and hair added).
+"Professional Boxing Ring Arena" (https://skfb.ly/oMVZX) by Inditrion Dradnon.
+  Modified: arena shell and near ropes removed, rescaled, re-centred.
+Animations: Adobe Mixamo.

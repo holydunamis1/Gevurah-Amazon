@@ -1,0 +1,2065 @@
+{
+  "@@locale": "en",
+  "appName": "Gevurah Boxing",
+  "@appName": {
+    "description": "The app name shown to the player"
+  },
+  "struggle_fear": "Fear",
+  "@struggle_fear": {
+    "description": "A struggle (opponent) name. Sensitive: review first."
+  },
+  "struggle_fear_tell": "Fast, unpredictable flurries. Stay calm and answer each one.",
+  "@struggle_fear_tell": {
+    "description": "One line on how the struggle fights. Encouraging only."
+  },
+  "struggle_worry": "Worry",
+  "@struggle_worry": {
+    "description": "A struggle (opponent) name. Sensitive: review first."
+  },
+  "struggle_worry_tell": "Many small hits that add up. Don't let them pile up.",
+  "@struggle_worry_tell": {
+    "description": "One line on how the struggle fights. Encouraging only."
+  },
+  "struggle_anger": "Anger",
+  "@struggle_anger": {
+    "description": "A struggle (opponent) name. Sensitive: review first."
+  },
+  "struggle_anger_tell": "Slow, charged heavy swings. Slip them, then strike back.",
+  "@struggle_anger_tell": {
+    "description": "One line on how the struggle fights. Encouraging only."
+  },
+  "struggle_impatience": "Impatience",
+  "@struggle_impatience": {
+    "description": "A struggle (opponent) name. Sensitive: review first."
+  },
+  "struggle_impatience_tell": "Attacks before its own tell finishes. Answer early.",
+  "@struggle_impatience_tell": {
+    "description": "One line on how the struggle fights. Encouraging only."
+  },
+  "struggle_loneliness": "Loneliness",
+  "@struggle_loneliness": {
+    "description": "A struggle (opponent) name. Sensitive: review first."
+  },
+  "struggle_loneliness_tell": "Crowds in close, and the corner offers less rest.",
+  "@struggle_loneliness_tell": {
+    "description": "One line on how the struggle fights. Encouraging only."
+  },
+  "struggle_discouragement": "Discouragement",
+  "@struggle_discouragement": {
+    "description": "A struggle (opponent) name. Sensitive: review first."
+  },
+  "struggle_discouragement_tell": "Weak hits that drain your Stamina. Keep some in reserve.",
+  "@struggle_discouragement_tell": {
+    "description": "One line on how the struggle fights. Encouraging only."
+  },
+  "struggle_exhaustion": "Exhaustion",
+  "@struggle_exhaustion": {
+    "description": "A struggle (opponent) name. Sensitive: review first."
+  },
+  "struggle_exhaustion_tell": "Everything costs double Stamina. Choose each action with care.",
+  "@struggle_exhaustion_tell": {
+    "description": "One line on how the struggle fights. Encouraging only."
+  },
+  "struggle_envy": "Envy",
+  "@struggle_envy": {
+    "description": "A struggle (opponent) name. Sensitive: review first."
+  },
+  "struggle_envy_tell": "Mirrors your last move. Mix up what you do.",
+  "@struggle_envy_tell": {
+    "description": "One line on how the struggle fights. Encouraging only."
+  },
+  "struggle_doubt": "Doubt",
+  "@struggle_doubt": {
+    "description": "A struggle (opponent) name. Sensitive: review first."
+  },
+  "struggle_doubt_tell": "Some tells are false. Read which one is real.",
+  "@struggle_doubt_tell": {
+    "description": "One line on how the struggle fights. Encouraging only."
+  },
+  "struggle_temptation": "Temptation",
+  "@struggle_temptation": {
+    "description": "A struggle (opponent) name. Sensitive: review first."
+  },
+  "struggle_temptation_tell": "Baited openings that are traps. Not every opening is safe.",
+  "@struggle_temptation_tell": {
+    "description": "One line on how the struggle fights. Encouraging only."
+  },
+  "struggle_rejection": "Rejection",
+  "@struggle_rejection": {
+    "description": "A struggle (opponent) name. Sensitive: review first."
+  },
+  "struggle_rejection_tell": "Pulls back when you press. Draw it in.",
+  "@struggle_rejection_tell": {
+    "description": "One line on how the struggle fights. Encouraging only."
+  },
+  "struggle_bitterness": "Bitterness",
+  "@struggle_bitterness": {
+    "description": "A struggle (opponent) name. Sensitive: review first."
+  },
+  "struggle_bitterness_tell": "Returns your last hit. Strike with care.",
+  "@struggle_bitterness_tell": {
+    "description": "One line on how the struggle fights. Encouraging only."
+  },
+  "struggle_pride": "Pride",
+  "@struggle_pride": {
+    "description": "A struggle (opponent) name. Sensitive: review first."
+  },
+  "struggle_pride_tell": "Counters you when you overreach. Stay measured.",
+  "@struggle_pride_tell": {
+    "description": "One line on how the struggle fights. Encouraging only."
+  },
+  "struggle_shame": "Shame",
+  "@struggle_shame": {
+    "description": "A struggle (opponent) name. Sensitive: review first."
+  },
+  "struggle_shame_tell": "Its guard stays low until you stop swinging wildly. Be patient.",
+  "@struggle_shame_tell": {
+    "description": "One line on how the struggle fights. Encouraging only."
+  },
+  "struggle_failure": "Failure",
+  "@struggle_failure": {
+    "description": "A struggle (opponent) name. Sensitive: review first."
+  },
+  "struggle_failure_tell": "Gets back up once after a knockdown. Finish the job.",
+  "@struggle_failure_tell": {
+    "description": "One line on how the struggle fights. Encouraging only."
+  },
+  "struggle_giving_up": "Giving Up",
+  "@struggle_giving_up": {
+    "description": "A struggle (opponent) name. Sensitive: review first."
+  },
+  "struggle_giving_up_tell": "Blends every earlier tell. This is the last bout.",
+  "@struggle_giving_up_tell": {
+    "description": "One line on how the struggle fights. Encouraging only."
+  },
+  "struggle_complaining": "Complaining",
+  "@struggle_complaining": {
+    "description": "A struggle (opponent) name. Sensitive: review first."
+  },
+  "struggle_complaining_tell": "Constant small jabs. Don't let them wear you down.",
+  "@struggle_complaining_tell": {
+    "description": "One line on how the struggle fights. Encouraging only."
+  },
+  "struggle_procrastination": "Procrastination",
+  "@struggle_procrastination": {
+    "description": "A struggle (opponent) name. Sensitive: review first."
+  },
+  "struggle_procrastination_tell": "Strikes late. Wait for the real moment.",
+  "@struggle_procrastination_tell": {
+    "description": "One line on how the struggle fights. Encouraging only."
+  },
+  "struggle_distraction": "Distraction",
+  "@struggle_distraction": {
+    "description": "A struggle (opponent) name. Sensitive: review first."
+  },
+  "struggle_distraction_tell": "Decoys everywhere. Stay on the real tell.",
+  "@struggle_distraction_tell": {
+    "description": "One line on how the struggle fights. Encouraging only."
+  },
+  "struggle_money_pressure": "Money Pressure",
+  "@struggle_money_pressure": {
+    "description": "A struggle (opponent) name. Sensitive: review first."
+  },
+  "struggle_money_pressure_tell": "Pressure that grows as the bout goes on. Keep steady.",
+  "@struggle_money_pressure_tell": {
+    "description": "One line on how the struggle fights. Encouraging only."
+  },
+  "struggle_comparison": "Comparison",
+  "@struggle_comparison": {
+    "description": "A struggle (opponent) name. Sensitive: review first."
+  },
+  "struggle_comparison_tell": "Copies what you do. Find your own rhythm.",
+  "@struggle_comparison_tell": {
+    "description": "One line on how the struggle fights. Encouraging only."
+  },
+  "struggle_regret": "Regret",
+  "@struggle_regret": {
+    "description": "A struggle (opponent) name. Sensitive: review first."
+  },
+  "struggle_regret_tell": "Repeats its moves. Learn the pattern.",
+  "@struggle_regret_tell": {
+    "description": "One line on how the struggle fights. Encouraging only."
+  },
+  "struggle_indecision": "Indecision",
+  "@struggle_indecision": {
+    "description": "A struggle (opponent) name. Sensitive: review first."
+  },
+  "struggle_indecision_tell": "Splits two ways at once. Choose and commit.",
+  "@struggle_indecision_tell": {
+    "description": "One line on how the struggle fights. Encouraging only."
+  },
+  "struggle_overwhelm": "Overwhelm",
+  "@struggle_overwhelm": {
+    "description": "A struggle (opponent) name. Sensitive: review first."
+  },
+  "struggle_overwhelm_tell": "Swarms with many small moves. Take one at a time.",
+  "@struggle_overwhelm_tell": {
+    "description": "One line on how the struggle fights. Encouraging only."
+  },
+  "struggle_perfectionism": "Perfectionism",
+  "@struggle_perfectionism": {
+    "description": "A struggle (opponent) name. Sensitive: review first."
+  },
+  "struggle_perfectionism_tell": "Demands exact timing. Good enough still counts.",
+  "@struggle_perfectionism_tell": {
+    "description": "One line on how the struggle fights. Encouraging only."
+  },
+  "struggle_unforgiveness": "Unforgiveness",
+  "@struggle_unforgiveness": {
+    "description": "A struggle (opponent) name. Sensitive: review first."
+  },
+  "struggle_unforgiveness_tell": "Holds a grudge and pays back every hit. Let go to move on.",
+  "@struggle_unforgiveness_tell": {
+    "description": "One line on how the struggle fights. Encouraging only."
+  },
+  "move_strike": "Strike",
+  "@move_strike": {
+    "description": "Name of a kind of incoming move, shown with its tell"
+  },
+  "move_flurry": "Flurry",
+  "@move_flurry": {
+    "description": "Name of a kind of incoming move, shown with its tell"
+  },
+  "move_heavy": "Heavy swing",
+  "@move_heavy": {
+    "description": "Name of a kind of incoming move, shown with its tell"
+  },
+  "move_ping": "Small hits",
+  "@move_ping": {
+    "description": "Name of a kind of incoming move, shown with its tell"
+  },
+  "move_fake": "False tell",
+  "@move_fake": {
+    "description": "Name of a kind of incoming move, shown with its tell"
+  },
+  "move_bait": "Bait",
+  "@move_bait": {
+    "description": "Name of a kind of incoming move, shown with its tell"
+  },
+  "move_drain": "Drain",
+  "@move_drain": {
+    "description": "Name of a kind of incoming move, shown with its tell"
+  },
+  "stance_steady": "Steady",
+  "@stance_steady": {
+    "description": "Corner stance"
+  },
+  "stance_steady_hint": "Wider guard windows, smaller strike damage.",
+  "stance_bold": "Bold",
+  "@stance_bold": {
+    "description": "Corner stance"
+  },
+  "stance_bold_hint": "Larger strike damage, narrower guard windows.",
+  "stance_patient": "Patient",
+  "@stance_patient": {
+    "description": "Corner stance"
+  },
+  "stance_patient_hint": "Longer telegraphs, slower Stamina recovery.",
+  "cardType_strike": "Strike",
+  "@cardType_strike": {
+    "description": "Verse card type"
+  },
+  "cardType_guard": "Guard",
+  "@cardType_guard": {
+    "description": "Verse card type"
+  },
+  "cardType_insight": "Insight",
+  "@cardType_insight": {
+    "description": "Verse card type"
+  },
+  "cardType_steadiness": "Steadiness",
+  "@cardType_steadiness": {
+    "description": "Verse card type"
+  },
+  "cardEffect_strike": "Perfect strikes deal {percent}% more damage",
+  "@cardEffect_strike": {
+    "description": "Strike card effect",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "cardTradeoff_strike": "Combos cost {stamina} more Stamina",
+  "@cardTradeoff_strike": {
+    "description": "Strike card trade-off",
+    "placeholders": {
+      "stamina": {
+        "type": "int"
+      }
+    }
+  },
+  "cardEffect_guard": "Perfect guards return {stamina} Stamina",
+  "@cardEffect_guard": {
+    "description": "Guard card effect",
+    "placeholders": {
+      "stamina": {
+        "type": "int"
+      }
+    }
+  },
+  "cardTradeoff_guard": "Good guards reduce {percent}% less damage",
+  "@cardTradeoff_guard": {
+    "description": "Guard card trade-off",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "cardEffect_insight": "Telegraphs last {ms} ms longer",
+  "@cardEffect_insight": {
+    "description": "Insight card effect",
+    "placeholders": {
+      "ms": {
+        "type": "int"
+      }
+    }
+  },
+  "cardTradeoff_insight": "Strike windows are {ms} ms narrower",
+  "@cardTradeoff_insight": {
+    "description": "Insight card trade-off",
+    "placeholders": {
+      "ms": {
+        "type": "int"
+      }
+    }
+  },
+  "cardEffect_steadiness": "Damage taken drops {percent}% when Resolve is low",
+  "@cardEffect_steadiness": {
+    "description": "Steadiness card effect",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "cardTradeoff_steadiness": "Stamina recovers {percent}% slower",
+  "@cardTradeoff_steadiness": {
+    "description": "Steadiness card trade-off",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "bookName": "{book, select, 5{Deuteronomy} 6{Joshua} 16{Nehemiah} 19{Psalms} 20{Proverbs} 21{Ecclesiastes} 23{Isaiah} 25{Lamentations} 33{Micah} 35{Habakkuk} 40{Matthew} 41{Mark} 43{John} 45{Romans} 46{1 Corinthians} 47{2 Corinthians} 48{Galatians} 49{Ephesians} 50{Philippians} 51{Colossians} 52{1 Thessalonians} 53{2 Thessalonians} 55{2 Timothy} 58{Hebrews} 59{James} 60{1 Peter} 62{1 John} 65{Jude} other{}}",
+  "@bookName": {
+    "description": "A book of the Bible by its number (1 to 66). Other numbers fall back to the English canon name in code.",
+    "placeholders": {
+      "book": {
+        "type": "String"
+      }
+    }
+  },
+  "verseReference": "{book} {chapter}:{verse}",
+  "@verseReference": {
+    "description": "A verse reference. Right-to-left languages may reorder.",
+    "placeholders": {
+      "book": {
+        "type": "String"
+      },
+      "chapter": {
+        "type": "int"
+      },
+      "verse": {
+        "type": "int"
+      }
+    }
+  },
+  "tierLabel": "Tier {tier}",
+  "@tierLabel": {
+    "description": "A tier of struggles",
+    "placeholders": {
+      "tier": {
+        "type": "int"
+      }
+    }
+  },
+  "roundLabel": "Round {round} of {total}",
+  "@roundLabel": {
+    "description": "HUD round label",
+    "placeholders": {
+      "round": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "hudResolve": "Resolve",
+  "@hudResolve": {
+    "description": "Meter name"
+  },
+  "hudStamina": "Stamina",
+  "@hudStamina": {
+    "description": "Meter name"
+  },
+  "hudWeight": "Weight",
+  "@hudWeight": {
+    "description": "Meter name for the struggle"
+  },
+  "hudBreath": "Breath",
+  "@hudBreath": {
+    "description": "Button: restore Stamina once per round"
+  },
+  "hudPause": "Pause",
+  "@hudPause": {
+    "description": "Button"
+  },
+  "commonBack": "Back",
+  "@commonBack": {
+    "description": "Back button name for screen readers"
+  },
+  "commonClose": "Close",
+  "@commonClose": {
+    "description": "Close button name"
+  },
+  "homeContinue": "Continue",
+  "@homeContinue": {
+    "description": "Home: continue the journey"
+  },
+  "homeNext": "Next: {name}",
+  "@homeNext": {
+    "description": "Home: the next struggle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "homeJourney": "Journey",
+  "@homeJourney": {
+    "description": "Home card"
+  },
+  "homeDaily": "Daily Bout",
+  "@homeDaily": {
+    "description": "Home card"
+  },
+  "homeDailyDone": "Done today",
+  "@homeDailyDone": {
+    "description": "Home: daily bout finished"
+  },
+  "homeDailyStreak": "{count}-day streak",
+  "@homeDailyStreak": {
+    "description": "Home: daily streak",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeModes": "Modes",
+  "@homeModes": {
+    "description": "Home card"
+  },
+  "homeCards": "Cards",
+  "@homeCards": {
+    "description": "Home card"
+  },
+  "homeLibrary": "Verse library",
+  "@homeLibrary": {
+    "description": "Home card"
+  },
+  "homeSettings": "Settings",
+  "@homeSettings": {
+    "description": "Settings button name"
+  },
+  "homeSaveFailed": "Your progress could not be saved.",
+  "@homeSaveFailed": {
+    "description": "Home warning"
+  },
+  "homeSaveRetry": "Try again",
+  "@homeSaveRetry": {
+    "description": "Home warning action"
+  },
+  "homeNoticeRecovered": "Your progress was restored from a backup.",
+  "@homeNoticeRecovered": {
+    "description": "Home notice"
+  },
+  "homeNoticeStartedClean": "Your saved progress could not be read, so you are starting fresh.",
+  "@homeNoticeStartedClean": {
+    "description": "Home notice"
+  },
+  "homeNoticeDismiss": "Dismiss",
+  "@homeNoticeDismiss": {
+    "description": "Home notice action"
+  },
+  "homeReadOnly": "This save comes from a newer version of the app. Progress will not be changed.",
+  "@homeReadOnly": {
+    "description": "Home warning"
+  },
+  "opponentStart": "Start bout",
+  "@opponentStart": {
+    "description": "Opponent card button"
+  },
+  "opponentCards": "Your cards",
+  "@opponentCards": {
+    "description": "Opponent card section"
+  },
+  "opponentNoCards": "No cards equipped",
+  "@opponentNoCards": {
+    "description": "Opponent card"
+  },
+  "opponentChange": "Change cards",
+  "@opponentChange": {
+    "description": "Opponent card button"
+  },
+  "opponentVerse": "Before the bout",
+  "@opponentVerse": {
+    "description": "Opponent card section"
+  },
+  "opponentStance": "Stance: {name}",
+  "@opponentStance": {
+    "description": "Opponent card",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "fightPauseTitle": "Paused",
+  "@fightPauseTitle": {
+    "description": "Pause sheet"
+  },
+  "fightResume": "Resume",
+  "@fightResume": {
+    "description": "Pause sheet"
+  },
+  "fightLeave": "Main menu",
+  "@fightLeave": {
+    "description": "Pause sheet"
+  },
+  "fightLeaveTitle": "Leave this bout?",
+  "@fightLeaveTitle": {
+    "description": "Dialog"
+  },
+  "fightLeaveBody": "This bout will not be saved.",
+  "@fightLeaveBody": {
+    "description": "Dialog"
+  },
+  "fightStay": "Keep fighting",
+  "@fightStay": {
+    "description": "Dialog"
+  },
+  "cornerTitle": "Corner",
+  "@cornerTitle": {
+    "description": "Corner screen"
+  },
+  "cornerRoundDone": "Round {round} complete",
+  "@cornerRoundDone": {
+    "description": "Corner screen",
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "cornerNext": "Next round",
+  "@cornerNext": {
+    "description": "Corner screen button"
+  },
+  "cornerRested": "Stamina restored",
+  "@cornerRested": {
+    "description": "Corner screen"
+  },
+  "tenTitle": "Get up",
+  "@tenTitle": {
+    "description": "Ten-count screen"
+  },
+  "tenBody": "Tap steadily to stand back up.",
+  "@tenBody": {
+    "description": "Ten-count instruction"
+  },
+  "tenTap": "Tap",
+  "@tenTap": {
+    "description": "Ten-count tap button"
+  },
+  "tenProgress": "{count} of {total}",
+  "@tenProgress": {
+    "description": "Ten-count progress",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "tenStand": "Stand up",
+  "@tenStand": {
+    "description": "Ten-count button"
+  },
+  "resultWon": "You stood firm",
+  "@resultWon": {
+    "description": "Result title"
+  },
+  "resultLost": "Not this time",
+  "@resultLost": {
+    "description": "Result title"
+  },
+  "resultStars": "{count} of 3 stars",
+  "@resultStars": {
+    "description": "Stars summary",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "resultCard": "New card earned",
+  "@resultCard": {
+    "description": "Result"
+  },
+  "resultAchievements": "{count, plural, =1{1 new achievement} other{{count} new achievements}}",
+  "@resultAchievements": {
+    "description": "Result",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "resultContinue": "Next fight",
+  "@resultContinue": {
+    "description": "Result button"
+  },
+  "resultTryAgain": "Try again",
+  "@resultTryAgain": {
+    "description": "Result button"
+  },
+  "resultHome": "Home",
+  "@resultHome": {
+    "description": "Result button"
+  },
+  "cardsTitle": "Your cards",
+  "@cardsTitle": {
+    "description": "Card picker title"
+  },
+  "cardsHint": "Choose up to three verse cards.",
+  "@cardsHint": {
+    "description": "Card picker hint"
+  },
+  "cardsEquipped": "Equipped",
+  "@cardsEquipped": {
+    "description": "Card state"
+  },
+  "cardsFull": "Three cards are equipped. Remove one to add another.",
+  "@cardsFull": {
+    "description": "Card picker note"
+  },
+  "cardsEmpty": "Overcome struggles to earn cards.",
+  "@cardsEmpty": {
+    "description": "Card picker empty"
+  },
+  "cardsStance": "Stance",
+  "@cardsStance": {
+    "description": "Card picker section"
+  },
+  "cornerStance": "Stance for the next rounds",
+  "@cornerStance": {
+    "description": "Corner screen section"
+  },
+  "journeyTitle": "Journey",
+  "@journeyTitle": {
+    "description": "Journey map title"
+  },
+  "journeyFinal": "Still Standing",
+  "@journeyFinal": {
+    "description": "Label for the final bout"
+  },
+  "stateLocked": "Locked",
+  "@stateLocked": {
+    "description": "State of a struggle or mode that is not open"
+  },
+  "stateReady": "Ready",
+  "@stateReady": {
+    "description": "State of a struggle that is open and not yet overcome"
+  },
+  "stateOvercome": "Overcome",
+  "@stateOvercome": {
+    "description": "State of a struggle already overcome"
+  },
+  "tierCleared": "Tier cleared",
+  "@tierCleared": {
+    "description": "State of a tier whose struggles are all overcome"
+  },
+  "trialsTitle": "Trials",
+  "@trialsTitle": {
+    "description": "Trials screen title"
+  },
+  "trialsLocked": "Clear tier 1 of the Journey to open the Trials.",
+  "@trialsLocked": {
+    "description": "Trials locked message"
+  },
+  "modesTitle": "Modes",
+  "@modesTitle": {
+    "description": "Modes screen title"
+  },
+  "mode_journey": "Journey",
+  "@mode_journey": {
+    "description": "Mode name"
+  },
+  "modeDesc_journey": "Sixteen struggles in four tiers, ending with Still Standing.",
+  "@modeDesc_journey": {
+    "description": "Mode description"
+  },
+  "mode_trials": "Trials",
+  "@mode_trials": {
+    "description": "Mode name"
+  },
+  "modeDesc_trials": "Ten more struggles as a second track.",
+  "@modeDesc_trials": {
+    "description": "Mode description"
+  },
+  "modeUnlock_trials": "Clear tier 1 to open",
+  "@modeUnlock_trials": {
+    "description": "How a locked mode opens"
+  },
+  "mode_sparring": "Sparring",
+  "@mode_sparring": {
+    "description": "Mode name"
+  },
+  "modeDesc_sparring": "Rematch any struggle you have met, at a difficulty you choose.",
+  "@modeDesc_sparring": {
+    "description": "Mode description"
+  },
+  "modeUnlock_sparring": "Win your first bout to open",
+  "@modeUnlock_sparring": {
+    "description": "How a locked mode opens"
+  },
+  "mode_daily": "Daily Bout",
+  "@mode_daily": {
+    "description": "Mode name"
+  },
+  "modeDesc_daily": "One bout each day, the same for everyone.",
+  "@modeDesc_daily": {
+    "description": "Mode description"
+  },
+  "mode_endurance": "Endurance",
+  "@mode_endurance": {
+    "description": "Mode name"
+  },
+  "modeDesc_endurance": "Answer as many exchanges as you can as the pace rises.",
+  "@modeDesc_endurance": {
+    "description": "Mode description"
+  },
+  "modeUnlock_endurance": "Clear tier 2 to open",
+  "@modeUnlock_endurance": {
+    "description": "How a locked mode opens"
+  },
+  "mode_training": "Training",
+  "@mode_training": {
+    "description": "Mode name"
+  },
+  "modeDesc_training": "Learn each tell and the timing windows. No pressure and no stars.",
+  "@modeDesc_training": {
+    "description": "Mode description"
+  },
+  "modeIntroChoose": "Choose a struggle",
+  "@modeIntroChoose": {
+    "description": "Mode intro list heading"
+  },
+  "modeEmptySparring": "Win a bout to rematch it here.",
+  "@modeEmptySparring": {
+    "description": "Sparring with nothing to rematch"
+  },
+  "modeStart": "Start",
+  "@modeStart": {
+    "description": "Mode intro start button"
+  },
+  "difficultyTitle": "Difficulty",
+  "@difficultyTitle": {
+    "description": "Sparring difficulty heading"
+  },
+  "difficultyHint": "Difficulty changes how much Weight the struggle carries.",
+  "@difficultyHint": {
+    "description": "Sparring difficulty hint"
+  },
+  "difficulty_gentle": "Gentle",
+  "@difficulty_gentle": {
+    "description": "Difficulty name"
+  },
+  "difficulty_standard": "Standard",
+  "@difficulty_standard": {
+    "description": "Difficulty name"
+  },
+  "difficulty_hard": "Hard",
+  "@difficulty_hard": {
+    "description": "Difficulty name"
+  },
+  "achievementsTitle": "Achievements",
+  "@achievementsTitle": {
+    "description": "Achievements screen title"
+  },
+  "achievementsProgress": "{count} of {total}",
+  "@achievementsProgress": {
+    "description": "Achievements unlocked count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "achievementUnlocked": "Unlocked",
+  "@achievementUnlocked": {
+    "description": "Achievement state"
+  },
+  "achievementLocked": "Locked",
+  "@achievementLocked": {
+    "description": "Achievement state"
+  },
+  "achievement_first_win": "First bout won",
+  "@achievement_first_win": {
+    "description": "Achievement name"
+  },
+  "achievement_first_win_desc": "Win a bout.",
+  "@achievement_first_win_desc": {
+    "description": "Achievement description"
+  },
+  "achievement_no_downs": "Never down",
+  "@achievement_no_downs": {
+    "description": "Achievement name"
+  },
+  "achievement_no_downs_desc": "Win a bout without being knocked down.",
+  "@achievement_no_downs_desc": {
+    "description": "Achievement description"
+  },
+  "achievement_perfect_run": "In rhythm",
+  "@achievement_perfect_run": {
+    "description": "Achievement name"
+  },
+  "achievement_perfect_run_desc": "Make five perfect responses in a row.",
+  "@achievement_perfect_run_desc": {
+    "description": "Achievement description"
+  },
+  "achievement_three_stars": "Three stars",
+  "@achievement_three_stars": {
+    "description": "Achievement name"
+  },
+  "achievement_three_stars_desc": "Win a bout with three stars.",
+  "@achievement_three_stars_desc": {
+    "description": "Achievement description"
+  },
+  "achievement_got_back_up": "Back up",
+  "@achievement_got_back_up": {
+    "description": "Achievement name"
+  },
+  "achievement_got_back_up_desc": "Get back up after a knockdown.",
+  "@achievement_got_back_up_desc": {
+    "description": "Achievement description"
+  },
+  "achievement_tier_1": "Tier 1 cleared",
+  "@achievement_tier_1": {
+    "description": "Achievement name"
+  },
+  "achievement_tier_1_desc": "Overcome every struggle in tier 1.",
+  "@achievement_tier_1_desc": {
+    "description": "Achievement description"
+  },
+  "achievement_tier_2": "Tier 2 cleared",
+  "@achievement_tier_2": {
+    "description": "Achievement name"
+  },
+  "achievement_tier_2_desc": "Overcome every struggle in tier 2.",
+  "@achievement_tier_2_desc": {
+    "description": "Achievement description"
+  },
+  "achievement_tier_3": "Tier 3 cleared",
+  "@achievement_tier_3": {
+    "description": "Achievement name"
+  },
+  "achievement_tier_3_desc": "Overcome every struggle in tier 3.",
+  "@achievement_tier_3_desc": {
+    "description": "Achievement description"
+  },
+  "achievement_tier_4": "Tier 4 cleared",
+  "@achievement_tier_4": {
+    "description": "Achievement name"
+  },
+  "achievement_tier_4_desc": "Overcome every struggle in tier 4.",
+  "@achievement_tier_4_desc": {
+    "description": "Achievement description"
+  },
+  "achievement_still_standing": "Still Standing",
+  "@achievement_still_standing": {
+    "description": "Achievement name"
+  },
+  "achievement_still_standing_desc": "Win the final bout.",
+  "@achievement_still_standing_desc": {
+    "description": "Achievement description"
+  },
+  "achievement_trials_done": "Trials complete",
+  "@achievement_trials_done": {
+    "description": "Achievement name"
+  },
+  "achievement_trials_done_desc": "Overcome all ten Trials.",
+  "@achievement_trials_done_desc": {
+    "description": "Achievement description"
+  },
+  "achievement_ten_cards": "Ten cards",
+  "@achievement_ten_cards": {
+    "description": "Achievement name"
+  },
+  "achievement_ten_cards_desc": "Earn ten verse cards.",
+  "@achievement_ten_cards_desc": {
+    "description": "Achievement description"
+  },
+  "achievement_twenty_stars": "Twenty stars",
+  "@achievement_twenty_stars": {
+    "description": "Achievement name"
+  },
+  "achievement_twenty_stars_desc": "Earn twenty stars in total.",
+  "@achievement_twenty_stars_desc": {
+    "description": "Achievement description"
+  },
+  "achievement_daily_3": "Three days",
+  "@achievement_daily_3": {
+    "description": "Achievement name"
+  },
+  "achievement_daily_3_desc": "Complete the Daily Bout three days in a row.",
+  "@achievement_daily_3_desc": {
+    "description": "Achievement description"
+  },
+  "achievement_daily_7": "A full week",
+  "@achievement_daily_7": {
+    "description": "Achievement name"
+  },
+  "achievement_daily_7_desc": "Complete the Daily Bout seven days in a row.",
+  "@achievement_daily_7_desc": {
+    "description": "Achievement description"
+  },
+  "enduranceRound": "Round {round}",
+  "@enduranceRound": {
+    "description": "Endurance HUD round label, no total",
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "enduranceResult": "{count, plural, =1{1 exchange answered} other{{count} exchanges answered}}",
+  "@enduranceResult": {
+    "description": "Endurance result headline",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "enduranceBest": "Best: {count}",
+  "@enduranceBest": {
+    "description": "Endurance best run",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "enduranceNewBest": "New best",
+  "@enduranceNewBest": {
+    "description": "Endurance result badge"
+  },
+  "libraryTitle": "Verse library",
+  "@libraryTitle": {
+    "description": "Verse library title"
+  },
+  "libraryTabCards": "Cards",
+  "@libraryTabCards": {
+    "description": "Library tab"
+  },
+  "libraryTabStruggles": "Struggles",
+  "@libraryTabStruggles": {
+    "description": "Library tab"
+  },
+  "libraryTabMoments": "Moments",
+  "@libraryTabMoments": {
+    "description": "Library tab"
+  },
+  "libraryEmptyStruggles": "Meet a struggle in the Journey to read its verse here.",
+  "@libraryEmptyStruggles": {
+    "description": "Library empty"
+  },
+  "libraryEmpty": "No verses are available right now.",
+  "@libraryEmpty": {
+    "description": "Library nothing loaded"
+  },
+  "libraryCorner": "Between rounds",
+  "@libraryCorner": {
+    "description": "Library section"
+  },
+  "libraryTenCount": "Getting back up",
+  "@libraryTenCount": {
+    "description": "Library section"
+  },
+  "libraryWin": "After a win",
+  "@libraryWin": {
+    "description": "Library section"
+  },
+  "libraryLoss": "Encouragement after a loss",
+  "@libraryLoss": {
+    "description": "Library section"
+  },
+  "libraryDaily": "Daily verses",
+  "@libraryDaily": {
+    "description": "Library section"
+  },
+  "dailyOff": "The Daily Bout is not available right now.",
+  "@dailyOff": {
+    "description": "Daily bout switched off"
+  },
+  "dailyDone": "Done for today. Come back tomorrow.",
+  "@dailyDone": {
+    "description": "Daily bout finished"
+  },
+  "dailyToday": "Today's struggle",
+  "@dailyToday": {
+    "description": "Daily bout heading"
+  },
+  "reminderToggle": "Remind me each day",
+  "@reminderToggle": {
+    "description": "Reminder switch"
+  },
+  "reminderTime": "Reminder time",
+  "@reminderTime": {
+    "description": "Reminder time row"
+  },
+  "reminderDenied": "Notifications are turned off for this app. Turn them on in your phone's settings to get a reminder.",
+  "@reminderDenied": {
+    "description": "Reminder permission refused"
+  },
+  "reminderTitle": "Daily Bout",
+  "@reminderTitle": {
+    "description": "Reminder notification title"
+  },
+  "reminderBody": "Today's bout is ready.",
+  "@reminderBody": {
+    "description": "Reminder notification text"
+  },
+  "commonDismiss": "Dismiss",
+  "@commonDismiss": {
+    "description": "Dismiss a message"
+  },
+  "onboardingPromise": "Face life's struggles one exchange at a time, with verses as your strategy.",
+  "@onboardingPromise": {
+    "description": "First-run promise"
+  },
+  "onboardingLanguage": "Language",
+  "@onboardingLanguage": {
+    "description": "First-run language heading"
+  },
+  "onboardingPlay": "Play",
+  "@onboardingPlay": {
+    "description": "First-run button"
+  },
+  "settingsTitle": "Settings",
+  "@settingsTitle": {
+    "description": "Settings title"
+  },
+  "settingsAchievements": "Achievements",
+  "@settingsAchievements": {
+    "description": "Settings row"
+  },
+  "settingsLanguage": "Language",
+  "@settingsLanguage": {
+    "description": "Settings row"
+  },
+  "settingsLanguagePhone": "Phone's language",
+  "@settingsLanguagePhone": {
+    "description": "Follow the phone language"
+  },
+  "settingsTheme": "Appearance",
+  "@settingsTheme": {
+    "description": "Settings section"
+  },
+  "theme_system": "Match phone",
+  "@theme_system": {
+    "description": "Theme choice"
+  },
+  "theme_light": "Light",
+  "@theme_light": {
+    "description": "Theme choice"
+  },
+  "theme_dark": "Dark",
+  "@theme_dark": {
+    "description": "Theme choice"
+  },
+  "settingsPlay": "Play",
+  "@settingsPlay": {
+    "description": "Settings section"
+  },
+  "settingsSound": "Sound effects",
+  "@settingsSound": {
+    "description": "Settings switch"
+  },
+  "settingsMusic": "Music",
+  "@settingsMusic": {
+    "description": "Settings switch"
+  },
+  "settingsHaptics": "Vibration",
+  "@settingsHaptics": {
+    "description": "Settings switch"
+  },
+  "settingsReminder": "Daily reminder",
+  "@settingsReminder": {
+    "description": "Settings section"
+  },
+  "settingsStore": "Ads and purchases",
+  "@settingsStore": {
+    "description": "Settings section"
+  },
+  "settingsRemoveAds": "Remove Ads",
+  "@settingsRemoveAds": {
+    "description": "Settings row"
+  },
+  "settingsAdsRemoved": "Ads removed",
+  "@settingsAdsRemoved": {
+    "description": "Badge when ads are removed"
+  },
+  "settingsRestore": "Restore purchase",
+  "@settingsRestore": {
+    "description": "Settings row"
+  },
+  "settingsPrivacyOptions": "Privacy choices",
+  "@settingsPrivacyOptions": {
+    "description": "Settings row"
+  },
+  "settingsAbout": "About",
+  "@settingsAbout": {
+    "description": "Settings section"
+  },
+  "settingsSupport": "Contact support",
+  "@settingsSupport": {
+    "description": "Settings row"
+  },
+  "settingsPrivacy": "Privacy policy",
+  "@settingsPrivacy": {
+    "description": "Settings row"
+  },
+  "settingsLicenses": "Licenses",
+  "@settingsLicenses": {
+    "description": "Settings row"
+  },
+  "upgradeTitle": "Remove Ads",
+  "@upgradeTitle": {
+    "description": "Upgrade title"
+  },
+  "upgradeBody": "A one-time purchase that removes banner and full-screen ads. It does not unlock anything in the game, which is free to play.",
+  "@upgradeBody": {
+    "description": "Upgrade explanation"
+  },
+  "upgradeBuy": "Remove Ads for {price}",
+  "@upgradeBuy": {
+    "description": "Upgrade button",
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "upgradeBuyNoPrice": "Remove Ads",
+  "@upgradeBuyNoPrice": {
+    "description": "Upgrade button when no price is known"
+  },
+  "upgradeUnavailable": "The store is not available right now.",
+  "@upgradeUnavailable": {
+    "description": "Upgrade store unavailable"
+  },
+  "upgradeOwned": "Ads are removed. Thank you.",
+  "@upgradeOwned": {
+    "description": "Upgrade already owned"
+  },
+  "purchaseDone": "Thank you. Ads are removed.",
+  "@purchaseDone": {
+    "description": "Purchase outcome"
+  },
+  "purchaseRestored": "Your purchase was restored.",
+  "@purchaseRestored": {
+    "description": "Purchase outcome"
+  },
+  "purchaseNothing": "No earlier purchase was found.",
+  "@purchaseNothing": {
+    "description": "Purchase outcome"
+  },
+  "purchaseFailed": "Something went wrong. Please try again.",
+  "@purchaseFailed": {
+    "description": "Purchase outcome"
+  },
+  "purchasePending": "Your purchase is pending.",
+  "@purchasePending": {
+    "description": "Purchase outcome"
+  },
+  "purchaseCancelled": "The purchase was cancelled.",
+  "@purchaseCancelled": {
+    "description": "Purchase outcome"
+  },
+  "licensesTitle": "Licenses",
+  "@licensesTitle": {
+    "description": "Licenses title"
+  },
+  "licensesIntro": "Scripture in this app comes from the sources below.",
+  "@licensesIntro": {
+    "description": "Licenses intro"
+  },
+  "licensesLink": "Open license page",
+  "@licensesLink": {
+    "description": "Licenses link"
+  },
+  "licensesEmpty": "No notices could be loaded.",
+  "@licensesEmpty": {
+    "description": "Licenses empty"
+  },
+  "errorTitle": "Something went wrong",
+  "@errorTitle": {
+    "description": "Error screen title"
+  },
+  "errorMessage": "The app hit a problem. You can try again, or send a report by email.",
+  "@errorMessage": {
+    "description": "Error screen text"
+  },
+  "errorRetry": "Try again",
+  "@errorRetry": {
+    "description": "Error screen button"
+  },
+  "errorReport": "Send a report",
+  "@errorReport": {
+    "description": "Error screen link"
+  },
+  "howToTitle": "How to play",
+  "@howToTitle": {
+    "description": "How to play screen title"
+  },
+  "howToWatchTitle": "Watch the tell",
+  "@howToWatchTitle": {
+    "description": "How to play card"
+  },
+  "howToWatchBody": "Before a struggle strikes it shows a tell. Learn its shape and its sound. Some tells are fakes.",
+  "@howToWatchBody": {
+    "description": "How to play card"
+  },
+  "howToAnswerTitle": "Answer on the beat",
+  "@howToAnswerTitle": {
+    "description": "How to play card"
+  },
+  "howToAnswerBody": "Guard: tap. Slip: swipe sideways. Take it: do nothing. Answer as the ring closes.",
+  "@howToAnswerBody": {
+    "description": "How to play card"
+  },
+  "howToStrikeTitle": "Strike when it opens",
+  "@howToStrikeTitle": {
+    "description": "How to play card"
+  },
+  "howToStrikeBody": "After a good answer an opening appears. Tap to strike, or tap twice on the beat for a combo.",
+  "@howToStrikeBody": {
+    "description": "How to play card"
+  },
+  "howToBreathTitle": "Breath and Stamina",
+  "@howToBreathTitle": {
+    "description": "How to play card"
+  },
+  "howToBreathBody": "Guarding and striking use Stamina. Once a round, press Breath to pause the clock and recover. Press pause any time to leave.",
+  "@howToBreathBody": {
+    "description": "How to play card"
+  },
+  "howToStart": "Got it",
+  "@howToStart": {
+    "description": "How to play button"
+  },
+  "howToOpen": "How to play",
+  "@howToOpen": {
+    "description": "Settings and opponent card row"
+  },
+  "trainingLessons": "Lessons",
+  "@trainingLessons": {
+    "description": "Training section header"
+  },
+  "trainingPractice": "Practice",
+  "@trainingPractice": {
+    "description": "Training section header"
+  },
+  "trainingPracticeRow": "Practice against any struggle",
+  "@trainingPracticeRow": {
+    "description": "Training row"
+  },
+  "lessonDoneLabel": "Done",
+  "@lessonDoneLabel": {
+    "description": "Semantic label for a completed lesson"
+  },
+  "lessonGuardTitle": "Guard",
+  "@lessonGuardTitle": {
+    "description": "Lesson title"
+  },
+  "lessonGuardGoal": "Tap as the ring closes to guard. Guard {count} blows.",
+  "@lessonGuardGoal": {
+    "description": "Lesson goal",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "lessonSlipTitle": "Slip",
+  "@lessonSlipTitle": {
+    "description": "Lesson title"
+  },
+  "lessonSlipGoal": "Swipe sideways to slip a heavy swing. Slip {count} swings.",
+  "@lessonSlipGoal": {
+    "description": "Lesson goal",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "lessonStrikeTitle": "Strike",
+  "@lessonStrikeTitle": {
+    "description": "Lesson title"
+  },
+  "lessonStrikeGoal": "After a good guard or slip, tap to strike. Land {count} strikes.",
+  "@lessonStrikeGoal": {
+    "description": "Lesson goal",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "lessonComboTitle": "Combo",
+  "@lessonComboTitle": {
+    "description": "Lesson title"
+  },
+  "lessonComboGoal": "After a good answer, tap twice on the beat. Land {count} combos.",
+  "@lessonComboGoal": {
+    "description": "Lesson goal",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "lessonBreathTitle": "Breath",
+  "@lessonBreathTitle": {
+    "description": "Lesson title"
+  },
+  "lessonBreathGoal": "Press Breath to pause the clock and recover Stamina. Use it once.",
+  "@lessonBreathGoal": {
+    "description": "Lesson goal"
+  },
+  "lessonFakeTitle": "Read a fake",
+  "@lessonFakeTitle": {
+    "description": "Lesson title"
+  },
+  "lessonFakeGoal": "Some tells are fakes. Do nothing when you see one. Read {count} fakes.",
+  "@lessonFakeGoal": {
+    "description": "Lesson goal",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "lessonProgress": "{done} of {total}",
+  "@lessonProgress": {
+    "description": "Lesson progress",
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "lessonComplete": "Lesson complete",
+  "@lessonComplete": {
+    "description": "Lesson overlay title"
+  },
+  "lessonNotYet": "Not quite yet",
+  "@lessonNotYet": {
+    "description": "Lesson overlay title when the bout ended first"
+  },
+  "lessonNext": "Next lesson",
+  "@lessonNext": {
+    "description": "Lesson overlay button"
+  },
+  "lessonRepeat": "Repeat",
+  "@lessonRepeat": {
+    "description": "Lesson overlay button"
+  },
+  "lessonBackToLessons": "Back to lessons",
+  "@lessonBackToLessons": {
+    "description": "Lesson overlay button"
+  },
+  "rewardAdTag": "Ad",
+  "@rewardAdTag": {
+    "description": "Small tag on rows that play an optional ad"
+  },
+  "rewardBreath": "Extra Breath for this bout",
+  "@rewardBreath": {
+    "description": "Rewarded ad row on the opponent card"
+  },
+  "rewardBreathReady": "Extra Breath ready",
+  "@rewardBreathReady": {
+    "description": "Shown after the Breath reward was earned"
+  },
+  "rewardStamina": "Start with +20 Stamina",
+  "@rewardStamina": {
+    "description": "Rewarded ad row on the Endurance opponent card"
+  },
+  "rewardStaminaReady": "Stamina boost ready",
+  "@rewardStaminaReady": {
+    "description": "Shown after the Stamina reward was earned"
+  },
+  "rewardRetry": "Try this bout again",
+  "@rewardRetry": {
+    "description": "Rewarded ad row on the result screen after a loss"
+  },
+  "rewardRestore": "Restore yesterday's Daily Bout",
+  "@rewardRestore": {
+    "description": "Rewarded ad row on the Daily Bout screen"
+  },
+  "rewardRestored": "Yesterday restored. Your streak goes on.",
+  "@rewardRestored": {
+    "description": "Shown after a Daily day was restored"
+  },
+  "rewardNotEarned": "No reward this time. The ad did not finish.",
+  "@rewardNotEarned": {
+    "description": "Shown when a rewarded ad was closed early or failed"
+  },
+  "rewardUnavailable": "No ad is ready right now. Try again later.",
+  "@rewardUnavailable": {
+    "description": "Shown when no rewarded ad could be shown"
+  },
+  "fightCue": "Tap to punch. Hold BLOCK when he winds up!",
+  "@fightCue": {
+    "description": "One-line cue shown over the first fight until the player has answered a few moves"
+  },
+  "fightBlock": "BLOCK",
+  "@fightBlock": {
+    "description": "The button held to block the opponent's punches"
+  },
+  "fightSuper": "SUPER",
+  "@fightSuper": {
+    "description": "The glowing button that throws the super punch when the power meter is full"
+  },
+  "fightScoreYou": "You",
+  "@fightScoreYou": {
+    "description": "The player's side of the live score, for example You 24 - Foe 17"
+  },
+  "fightScoreFoe": "Foe",
+  "@fightScoreFoe": {
+    "description": "The opponent's side of the live score"
+  },
+  "fightSecondWind": "Second wind",
+  "@fightSecondWind": {
+    "description": "Chip before the bell: watch an ad to get up once, for free, if knocked down"
+  },
+  "fightSecondWindReady": "Second wind ready",
+  "@fightSecondWindReady": {
+    "description": "Shown on the chip once the ad was watched"
+  },
+  "scorecardTitle": "Scorecard",
+  "@scorecardTitle": {
+    "description": "Heading of the round-by-round score"
+  },
+  "scorecardRound": "After round {round}",
+  "@scorecardRound": {
+    "description": "A row of the scorecard: the score when this round ended",
+    "placeholders": {
+      "round": {
+        "type": "int"
+      }
+    }
+  },
+  "scorecardFinal": "Final",
+  "@scorecardFinal": {
+    "description": "The last row of the scorecard"
+  },
+  "scorecardDecisionWon": "You won on points",
+  "@scorecardDecisionWon": {
+    "description": "Shown on the result when the three rounds ended without a knockout and the player had more points"
+  },
+  "scorecardDecisionLost": "The decision went against you",
+  "@scorecardDecisionLost": {
+    "description": "Shown on the result when the three rounds ended without a knockout and the opponent had more points"
+  },
+  "fightHintTap": "TAP HERE",
+  "@fightHintTap": {
+    "description": "Arrow label on the first fight: tap this area to punch"
+  },
+  "fightHintBlock": "HOLD BLOCK",
+  "@fightHintBlock": {
+    "description": "Arrow label on the first fight, pointing at the BLOCK button when the opponent winds up"
+  },
+  "fightEndKnockout": "KNOCKOUT!",
+  "@fightEndKnockout": {
+    "description": "Banner when the player's last punch ends the fight"
+  },
+  "fightEndDown": "DOWN FOR GOOD",
+  "@fightEndDown": {
+    "description": "Banner when the player is down for the third time and the fight is over"
+  },
+  "fightEndDecision": "TO THE JUDGES",
+  "@fightEndDecision": {
+    "description": "Banner when three rounds end without a knockout and the points decide"
+  },
+  "fightGloveTrial": "Glove trial",
+  "@fightGloveTrial": {
+    "description": "Chip before the bell: watch an ad to fight this bout in special gloves"
+  },
+  "fightGloveTrialReady": "Special gloves on",
+  "@fightGloveTrialReady": {
+    "description": "Shown on the chip once the ad was watched"
+  },
+  "fightStarChance": "Extra star chance",
+  "@fightStarChance": {
+    "description": "Chip before the bell: watch an ad so one knockdown does not cost a star"
+  },
+  "fightStarChanceReady": "Star chance on",
+  "@fightStarChanceReady": {
+    "description": "Shown on the chip once the ad was watched"
+  },
+  "resultXp": "+{xp} XP",
+  "@resultXp": {
+    "description": "Experience points the bout earned",
+    "placeholders": {
+      "xp": {
+        "type": "int"
+      }
+    }
+  },
+  "resultLevelUp": "Level up! You are level {level}",
+  "@resultLevelUp": {
+    "description": "Shown on the result when the boxer reached a new level",
+    "placeholders": {
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "rewardDouble": "Double your XP",
+  "@rewardDouble": {
+    "description": "Rewarded button on the result after a win: watch an ad to earn the bout's XP again"
+  },
+  "homeProfile": "Your boxer",
+  "@homeProfile": {
+    "description": "Home card: the boxer's level, look and records"
+  },
+  "homeProfileLevel": "Level {level}",
+  "@homeProfileLevel": {
+    "description": "Value on the boxer card",
+    "placeholders": {
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "homeChest": "Open today's chest",
+  "@homeChest": {
+    "description": "Home card: the daily chest is ready"
+  },
+  "homeChestValue": "+{xp} XP",
+  "@homeChestValue": {
+    "description": "Value on the chest card: what opening it gives now",
+    "placeholders": {
+      "xp": {
+        "type": "int"
+      }
+    }
+  },
+  "homeChestOpened": "Chest opened · {streak}-day run",
+  "@homeChestOpened": {
+    "description": "Home card after the chest was opened today",
+    "placeholders": {
+      "streak": {
+        "type": "int"
+      }
+    }
+  },
+  "homeBoss": "Boss of the week: {name}",
+  "@homeBoss": {
+    "description": "Home card for this week's boss",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "homeBossValue": "Beat it for a laurel and {xp} XP",
+  "@homeBossValue": {
+    "description": "Value on the boss card before it is beaten",
+    "placeholders": {
+      "xp": {
+        "type": "int"
+      }
+    }
+  },
+  "homeBossBeaten": "Beaten this week",
+  "@homeBossBeaten": {
+    "description": "Value on the boss card once it was beaten"
+  },
+  "rewardBonusChest": "Bonus chest",
+  "@rewardBonusChest": {
+    "description": "Rewarded button on Home after the daily chest: watch an ad for the chest's XP again"
+  },
+  "profileTitle": "Your boxer",
+  "@profileTitle": {
+    "description": "Title of the boxer screen"
+  },
+  "profileLevel": "Level {level}",
+  "@profileLevel": {
+    "description": "Level heading",
+    "placeholders": {
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "profileXp": "{xp} XP",
+  "@profileXp": {
+    "description": "Experience total",
+    "placeholders": {
+      "xp": {
+        "type": "int"
+      }
+    }
+  },
+  "profileXpNext": "{xp} XP to level {level}",
+  "@profileXpNext": {
+    "description": "Experience left to the next level",
+    "placeholders": {
+      "xp": {
+        "type": "int"
+      },
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "profileMaxLevel": "Top level",
+  "@profileMaxLevel": {
+    "description": "Shown at the highest level"
+  },
+  "profilePower": "Punch +{percent}%",
+  "@profilePower": {
+    "description": "Stat: extra punch damage from the level",
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "profileGuard": "Damage taken -{percent}%",
+  "@profileGuard": {
+    "description": "Stat: damage reduction from the level",
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "profileLook": "Look",
+  "@profileLook": {
+    "description": "Heading of the cosmetics"
+  },
+  "profileSlotGlove": "Gloves",
+  "@profileSlotGlove": {
+    "description": "Cosmetic slot"
+  },
+  "profileSlotTrunks": "Trunks",
+  "@profileSlotTrunks": {
+    "description": "Cosmetic slot"
+  },
+  "profileSlotBand": "Headband",
+  "@profileSlotBand": {
+    "description": "Cosmetic slot"
+  },
+  "profileSlotEmblem": "Emblem",
+  "@profileSlotEmblem": {
+    "description": "Cosmetic slot"
+  },
+  "profileUnlockStars": "{stars} stars",
+  "@profileUnlockStars": {
+    "description": "How a cosmetic unlocks: total stars",
+    "placeholders": {
+      "stars": {
+        "type": "int"
+      }
+    }
+  },
+  "profileUnlockAchievement": "Earn an achievement",
+  "@profileUnlockAchievement": {
+    "description": "How a cosmetic unlocks"
+  },
+  "profileUnlockBoss": "Beat a weekly boss",
+  "@profileUnlockBoss": {
+    "description": "How a cosmetic unlocks"
+  },
+  "profileRecords": "Records",
+  "@profileRecords": {
+    "description": "Heading of the records list"
+  },
+  "profileRecordRow": "Best {score}",
+  "@profileRecordRow": {
+    "description": "Best score for an opponent",
+    "placeholders": {
+      "score": {
+        "type": "int"
+      }
+    }
+  },
+  "profileRecordKo": "Fastest KO {time}",
+  "@profileRecordKo": {
+    "description": "Quickest knockout for an opponent",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "profileNoRecords": "Win a fight to set your first record.",
+  "@profileNoRecords": {
+    "description": "Shown with no records"
+  },
+  "cosmetic_glove_red": "Red gloves",
+  "@cosmetic_glove_red": {
+    "description": "Name of a cosmetic"
+  },
+  "cosmetic_glove_blue": "Blue gloves",
+  "@cosmetic_glove_blue": {
+    "description": "Name of a cosmetic"
+  },
+  "cosmetic_glove_green": "Green gloves",
+  "@cosmetic_glove_green": {
+    "description": "Name of a cosmetic"
+  },
+  "cosmetic_glove_gold": "Gold gloves",
+  "@cosmetic_glove_gold": {
+    "description": "Name of a cosmetic"
+  },
+  "cosmetic_glove_black": "Black gloves",
+  "@cosmetic_glove_black": {
+    "description": "Name of a cosmetic"
+  },
+  "cosmetic_glove_trial": "Special gloves",
+  "@cosmetic_glove_trial": {
+    "description": "Name of a cosmetic"
+  },
+  "cosmetic_trunks_gold": "Gold trunks",
+  "@cosmetic_trunks_gold": {
+    "description": "Name of a cosmetic"
+  },
+  "cosmetic_trunks_white": "White trunks",
+  "@cosmetic_trunks_white": {
+    "description": "Name of a cosmetic"
+  },
+  "cosmetic_trunks_purple": "Purple trunks",
+  "@cosmetic_trunks_purple": {
+    "description": "Name of a cosmetic"
+  },
+  "cosmetic_trunks_crimson": "Crimson trunks",
+  "@cosmetic_trunks_crimson": {
+    "description": "Name of a cosmetic"
+  },
+  "cosmetic_trunks_navy": "Navy trunks",
+  "@cosmetic_trunks_navy": {
+    "description": "Name of a cosmetic"
+  },
+  "cosmetic_band_none": "No headband",
+  "@cosmetic_band_none": {
+    "description": "Name of a cosmetic"
+  },
+  "cosmetic_band_red": "Red headband",
+  "@cosmetic_band_red": {
+    "description": "Name of a cosmetic"
+  },
+  "cosmetic_band_white": "White headband",
+  "@cosmetic_band_white": {
+    "description": "Name of a cosmetic"
+  },
+  "cosmetic_band_gold": "Gold headband",
+  "@cosmetic_band_gold": {
+    "description": "Name of a cosmetic"
+  },
+  "cosmetic_emblem_none": "No emblem",
+  "@cosmetic_emblem_none": {
+    "description": "Name of a cosmetic"
+  },
+  "cosmetic_emblem_cross": "Cross",
+  "@cosmetic_emblem_cross": {
+    "description": "Name of a cosmetic"
+  },
+  "cosmetic_emblem_star": "Star",
+  "@cosmetic_emblem_star": {
+    "description": "Name of a cosmetic"
+  },
+  "cosmetic_emblem_crown": "Crown",
+  "@cosmetic_emblem_crown": {
+    "description": "Name of a cosmetic"
+  },
+  "cosmetic_emblem_flame": "Flame",
+  "@cosmetic_emblem_flame": {
+    "description": "Name of a cosmetic"
+  },
+  "cosmetic_emblem_laurel": "Laurel",
+  "@cosmetic_emblem_laurel": {
+    "description": "Name of a cosmetic"
+  },
+  "settingsRate": "Rate the game",
+  "@settingsRate": {
+    "description": "Settings row: opens the store page"
+  },
+  "settingsShare": "Share the game",
+  "@settingsShare": {
+    "description": "Settings row: opens the phone's share sheet"
+  },
+  "shareGameText": "Gevurah Boxing: face life's struggles with verses as your strategy. {link}",
+  "@shareGameText": {
+    "description": "Text shared from Settings",
+    "placeholders": {
+      "link": {
+        "type": "String"
+      }
+    }
+  },
+  "resultShare": "Share your win",
+  "@resultShare": {
+    "description": "Result screen button after a win"
+  },
+  "shareWinText": "I stood firm against {name} in Gevurah Boxing! {link}",
+  "@shareWinText": {
+    "description": "Text shared after a win",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "link": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderOfferTitle": "Remind me to play daily?",
+  "@reminderOfferTitle": {
+    "description": "Offer shown once after the third win"
+  },
+  "reminderOfferYes": "Yes, remind me",
+  "@reminderOfferYes": {
+    "description": "Accept the daily reminder offer"
+  },
+  "reminderOfferNo": "No thanks",
+  "@reminderOfferNo": {
+    "description": "Decline the daily reminder offer"
+  },
+  "reminderOfferDone": "Reminder on. You can change the time in Settings.",
+  "@reminderOfferDone": {
+    "description": "Shown after accepting the reminder offer"
+  },
+  "settingsReport": "Send a diagnostic report",
+  "@settingsReport": {
+    "description": "Settings row: emails the on-device diagnostic log to support. Nothing is sent unless the player sends the email."
+  },
+  "settingsBoosts": "Free boosts",
+  "@settingsBoosts": {
+    "description": "Settings row opening the free boosts screen"
+  },
+  "boostsIntro": "Watch a short ad to earn a boost. Boosts you earn here are used in your next bout.",
+  "@boostsIntro": {
+    "description": "Intro line on the free boosts screen"
+  },
+  "boostsWaiting": "Ad loading…",
+  "@boostsWaiting": {
+    "description": "Shown while a rewarded ad loads"
+  },
+  "boostsEarned": "Boost earned",
+  "@boostsEarned": {
+    "description": "Shown once a boost is earned"
+  },
+  "fightRevive": "Revive",
+  "@fightRevive": {
+    "description": "Endurance: rewarded second chance after a knockout"
+  },
+  "fightHeadStart": "Head start",
+  "@fightHeadStart": {
+    "description": "Endurance pre-bout boost"
+  },
+  "fightHeadStartReady": "Head start ready",
+  "@fightHeadStartReady": {
+    "description": "Endurance boost earned"
+  },
+  "boostsFull": "Full",
+  "@boostsFull": {
+    "description": "Boost already held at the cap"
+  },
+  "homeBoostsReady": "Boosts ready: {count}",
+  "@homeBoostsReady": {
+    "description": "Home line: how many boosts the player holds",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reviveTitle": "Keep going?",
+  "@reviveTitle": {
+    "description": "Endurance revive question"
+  },
+  "reviveNo": "No thanks",
+  "@reviveNo": {
+    "description": "Declines the revive"
+  },
+  "boostsSectionTitle": "Free boosts · watch a short video for each",
+  "@boostsSectionTitle": {
+    "description": "Heading of the boost rows on the opponent card"
+  },
+  "boostHeld": "Held ×{count}",
+  "@boostHeld": {
+    "description": "Count of a boost already held",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "boostDescWind": "Get up once for free if you are knocked down.",
+  "@boostDescWind": {
+    "description": "One-line description of Second wind"
+  },
+  "boostDescGlove": "Fight this bout in special gloves.",
+  "@boostDescGlove": {
+    "description": "One-line description of Glove trial"
+  },
+  "boostDescStar": "One knockdown will not cost you a star.",
+  "@boostDescStar": {
+    "description": "One-line description of Extra star chance"
+  },
+  "boostDescHead": "Start an Endurance run with 2 extra Breaths.",
+  "@boostDescHead": {
+    "description": "One-line description of Head start"
+  },
+  "boostDescRevive": "Carry on once after a knockdown in Endurance.",
+  "@boostDescRevive": {
+    "description": "One-line description of Revive"
+  },
+  "commentaryRoundStart0": "And we're underway!",
+  "@commentaryRoundStart0": {
+    "description": "Spoken commentary line"
+  },
+  "commentaryRoundStart1": "Here we go!",
+  "@commentaryRoundStart1": {
+    "description": "Spoken commentary line"
+  },
+  "commentaryWindUp0": "Heavy swing coming!",
+  "@commentaryWindUp0": {
+    "description": "Spoken commentary line"
+  },
+  "commentaryWindUp1": "Watch for this one!",
+  "@commentaryWindUp1": {
+    "description": "Spoken commentary line"
+  },
+  "commentaryPerfectBlock0": "What a block!",
+  "@commentaryPerfectBlock0": {
+    "description": "Spoken commentary line"
+  },
+  "commentaryPerfectBlock1": "Perfect timing!",
+  "@commentaryPerfectBlock1": {
+    "description": "Spoken commentary line"
+  },
+  "commentaryCombo0": "What a combination!",
+  "@commentaryCombo0": {
+    "description": "Spoken commentary line"
+  },
+  "commentaryCombo1": "Clean shots landing!",
+  "@commentaryCombo1": {
+    "description": "Spoken commentary line"
+  },
+  "commentarySuperPunch0": "Super punch!",
+  "@commentarySuperPunch0": {
+    "description": "Spoken commentary line"
+  },
+  "commentarySuperPunch1": "That one shook the ring!",
+  "@commentarySuperPunch1": {
+    "description": "Spoken commentary line"
+  },
+  "commentaryHurt0": "Stay on your feet!",
+  "@commentaryHurt0": {
+    "description": "Spoken commentary line"
+  },
+  "commentaryHurt1": "Keep your guard up!",
+  "@commentaryHurt1": {
+    "description": "Spoken commentary line"
+  },
+  "commentaryFoeDown0": "That's a knockdown!",
+  "@commentaryFoeDown0": {
+    "description": "Spoken commentary line"
+  },
+  "commentaryFoeDown1": "It's down!",
+  "@commentaryFoeDown1": {
+    "description": "Spoken commentary line"
+  },
+  "commentaryPlayerDown0": "You're down. Get up!",
+  "@commentaryPlayerDown0": {
+    "description": "Spoken commentary line"
+  },
+  "commentaryPlayerDown1": "Rise, keep going!",
+  "@commentaryPlayerDown1": {
+    "description": "Spoken commentary line"
+  },
+  "commentaryGetUp0": "Back on your feet!",
+  "@commentaryGetUp0": {
+    "description": "Spoken commentary line"
+  },
+  "commentaryGetUp1": "And you're up again!",
+  "@commentaryGetUp1": {
+    "description": "Spoken commentary line"
+  },
+  "commentaryRoundEnd0": "That's the bell. Catch your breath.",
+  "@commentaryRoundEnd0": {
+    "description": "Spoken commentary line"
+  },
+  "commentaryRoundEnd1": "End of the round.",
+  "@commentaryRoundEnd1": {
+    "description": "Spoken commentary line"
+  },
+  "commentaryWin0": "That's the bout. Well fought!",
+  "@commentaryWin0": {
+    "description": "Spoken commentary line"
+  },
+  "commentaryWin1": "Victory is yours!",
+  "@commentaryWin1": {
+    "description": "Spoken commentary line"
+  },
+  "commentaryLoss0": "Not the end. Get back up.",
+  "@commentaryLoss0": {
+    "description": "Spoken commentary line"
+  },
+  "commentaryLoss1": "Shake it off. Try again.",
+  "@commentaryLoss1": {
+    "description": "Spoken commentary line"
+  },
+  "settingsCommentary": "Spoken commentary",
+  "@settingsCommentary": {
+    "description": "Settings switch for spoken commentary during bouts"
+  },
+  "fightUppercut": "UPPERCUT",
+  "@fightUppercut": {
+    "description": "The button that throws the uppercut when the power meter has enough power"
+  },
+  "lessonUppercutTitle": "Uppercut",
+  "@lessonUppercutTitle": {
+    "description": "Lesson title"
+  },
+  "lessonUppercutGoal": "Tap to build power. When he raises his guard, swipe up or press UPPERCUT. Throw {count} uppercuts.",
+  "@lessonUppercutGoal": {
+    "description": "Lesson goal",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

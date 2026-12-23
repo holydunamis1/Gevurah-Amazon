@@ -1,0 +1,41 @@
+name: sync
+
+# Manual. Pulls the latest game from holydunamis1/Gevurah (branch main), applies the Amazon
+# changes with tools/sync_from_gevurah.py, and commits the result to this repo's main.
+# If the main game changed in a place a patch depends on, the run fails and nothing is committed.
+
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: Gevurah branch or commit to sync from
+        default: main
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/checkout@v4
+        with:
+          repository: holydunamis1/Gevurah
+          ref: ${{ inputs.ref }}
+          path: _gevurah
+
+      - name: Apply the Amazon changes
+        run: python3 tools/sync_from_gevurah.py _gevurah
+
+      - name: Commit
+        run: |
+          rm -rf _gevurah
+          git config user.name "gevurah-amazon-sync"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "Already up to date."; exit 0; fi
+          git commit -m "Sync from Gevurah $(cut -d' ' -f2 SYNCED_FROM.txt | cut -c1-7)"
+          git push
