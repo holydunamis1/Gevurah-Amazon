@@ -15,7 +15,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build:
@@ -100,3 +100,14 @@ jobs:
           name: gevurah-amazon
           path: app/build/app/outputs/flutter-apk/app-release.apk
           retention-days: 30
+
+      - name: Publish a download link
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          SHA=$(git rev-parse --short HEAD)
+          TAG="amazon-apk-${{ github.run_number }}"
+          cp app/build/app/outputs/flutter-apk/app-release.apk "gevurah-amazon-$SHA.apk"
+          gh release create "$TAG" "gevurah-amazon-$SHA.apk" --prerelease --title "Amazon APK ${{ github.run_number }} ($SHA)" --notes "Signed Amazon Appstore build, commit $SHA. Direct link: https://github.com/${{ github.repository }}/releases/download/$TAG/gevurah-amazon-$SHA.apk"
+          echo "Download: https://github.com/${{ github.repository }}/releases/download/$TAG/gevurah-amazon-$SHA.apk"
