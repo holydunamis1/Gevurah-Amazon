@@ -14,14 +14,12 @@ import '../theme/icon_aliases.dart';
 import '../theme/tokens.dart';
 import '../widgets/app_row.dart';
 import '../widgets/bottom_sheet.dart';
-import '../widgets/entitlement_badge.dart';
 import '../widgets/nav_bar.dart';
 import '../widgets/screen_frame.dart';
 import '../widgets/section_header.dart';
 import '../widgets/segmented_control.dart';
 import '../widgets/toggle_row.dart';
 import 'parts/app_ad_slot.dart';
-import 'parts/purchase_feedback.dart';
 import 'parts/reminder_controls.dart';
 
 /// Every setting in one place: language, appearance, play options, the daily
@@ -107,8 +105,6 @@ class SettingsScreen extends StatelessWidget {
         listenable: Listenable.merge(<Listenable>[app.settings, app.entitlement, app.consent, app.locale]),
         builder: (BuildContext context, Widget? _) {
           final SettingsModel s = app.settings.settings;
-          final bool removed = app.entitlement.value.adsRemoved;
-          final bool busy = app.entitlement.value.activity != EntitlementActivity.idle;
           return ListView(
             padding: const EdgeInsets.all(Sp.lg),
             children: <Widget>[
